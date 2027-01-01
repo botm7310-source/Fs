@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "مجر أبو أسد",
+    "slug": "majar-abu-asad",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "majarabuasad",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.abuasad.majar"
+    },
+    "android": {
+      "package": "com.abuasad.majar",
+      "adaptiveIcon": {
+        "backgroundColor": "#071C32"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "نحتاج الوصول إلى الصور حتى ترفع صور أغراضك المعروضة للبيع.",
+          "cameraPermission": "نحتاج الكاميرا حتى تلتقط صور إعلانك."
+        }
+      ]
+    ]
+  }
+}
